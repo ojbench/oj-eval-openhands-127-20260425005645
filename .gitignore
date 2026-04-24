@@ -1,0 +1,15 @@
+## Build artifacts
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+## Executables
+code
+
+## Misc
+*.o
+*.obj
+*.exe
+*.out
